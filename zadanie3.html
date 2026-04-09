@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head><meta charset="UTF-8"><title>Zadanie 3</title></head>
+<body>
+<script>
+function fibonacci(n) {
+    let tablica = [];
+    for (let i = 0; i < n; i++) {
+        if (i === 0) tablica.push(0);
+        else if (i === 1) tablica.push(1);
+        else tablica.push(tablica[i - 1] + tablica[i - 2]);
+    }
+    console.log(tablica);
+}
+ 
+fibonacci(10);
+</script>
+</body>
+</html>
